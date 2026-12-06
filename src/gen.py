@@ -47,21 +47,19 @@ slide('<div class="wrap">' + eyebrow('Snapshot', 'Snapshot') + h2('Una gira, tre
 # ---------- 3 La oportunidad
 slide('<div class="split"><div class="txt">' + eyebrow('La oportunidad', 'The opportunity') +
       h2('Estamos construyendo la red de venues más importante del país', 'We are building the country’s most important venue network') +
-      bullets([('El interior del país no tiene recintos indoor de escala internacional.', 'The rest of the country has no international-scale indoor venues.'),
-               ('Para ver un gran show, el público tiene que viajar.', 'To see a major show, fans have to travel.'),
-               ('Más de 6 millones de personas viven a menos de 200 km de las ciudades de Rosario y Córdoba.', 'More than 6 million people live within 200 km of the cities of Rosario and Córdoba.'),
-               ('Llevamos los shows adonde está el público y reactivamos ciudades: más fechas, más turismo, más vida cultural.', 'We take shows to where the audience is and revive cities: more dates, more tourism, more cultural life.', 1),
-               ('<b>Llevamos las giras más allá de Buenos Aires</b>: Rosario y Córdoba se suman al circuito internacional.', '<b>We take tours beyond Buenos Aires</b>: Rosario and Córdoba join the international circuit.', 1)]) +
+      bullets([('En el interior de Argentina no existen recintos indoor de escala internacional. Para ver un show, el público tiene que viajar a Buenos Aires.', 'There are no international-scale indoor venues in Argentina’s interior. To see a show, fans have to travel to Buenos Aires.'),
+               ('Existen más de <b>6 millones de personas</b> a menos de 200 km de <b>Córdoba y Rosario</b>: ciudades que fueron focos culturales durante años y que hoy no tienen el espacio necesario para recibir un show internacional.', 'More than <b>6 million people</b> live within 200 km of <b>Córdoba and Rosario</b>: cities that were cultural hubs for years and today lack a space able to host an international show.'),
+               ('Es por eso que vamos a llevar los shows donde está el público y reactivaremos las ciudades del interior: <b>más shows, más turismo, más cultura</b>.', 'That is why we will take shows to where the audience is and revive the cities of the interior: <b>more shows, more tourism, more culture</b>.')]) +
       '</div>' + ph('c-bowl', 'Público en Córdoba Arena', 'big', 'm2') + '</div>')
 
 # ---------- 5 Arena urbana
 slide(ph('c-r4', 'Córdoba Arena en la ciudad', 'bg', 'm3') + '<div class="wrap over">' + eyebrow('El concepto', 'The concept') +
       h2('Centros de entretenimiento urbano', 'Urban entertainment centers') +
       lead('La infraestructura que el entretenimiento argentino necesita.', 'The infrastructure Argentine entertainment needs.') +
-      bullets([('Estamos llevando los shows al corazón de las principales ciudades del país.', 'We are bringing shows to the heart of the country’s main cities.'),
-               ('Hacemos foco en el desarrollo urbano y la logística inteligente: a los recintos se llega en transporte público, a pie o en auto.', 'A focus on urban development and smart logistics: the venues are reachable by public transport, on foot or by car.'),
-               ('Rodeada de hoteles, gastronomía, universidades y vida urbana.', 'Surrounded by hotels, restaurants, universities and city life.', 1),
-               ('Activa la zona antes, durante y después de cada show.', 'It brings the area to life before, during and after every show.', 1)]) + '</div>', 'full')
+      bullets([('Estamos llevando los shows al corazón de las <b>principales ciudades del país</b>.', 'We are bringing shows to the heart of the <b>country’s main cities</b>.'),
+               ('Hacemos foco en el <b>desarrollo urbano</b> y la <b>logística inteligente</b>: a los recintos se llega en transporte público, a pie o en auto.', 'A focus on <b>urban development</b> and <b>smart logistics</b>: the venues are reachable by public transport, on foot or by car.'),
+               ('Rodeada de áreas comerciales, gastronomía, universidades y vida urbana.', 'Surrounded by retail areas, restaurants, universities and city life.', 1),
+               ('Se activa toda la zona <b>antes, durante y después</b> de cada show.', 'The whole area comes alive <b>before, during and after</b> every show.', 1)]) + '</div>', 'full')
 
 PLANOS = {
  'rosario': [['planos/ros-1','Planta 1 · Campo','Level 1 · Floor'],['planos/ros-2','Planta 2 · Explanada','Level 2 · Concourse'],['planos/ros-3','Planta 3 · Servicios','Level 3 · Services'],['planos/ros-4','Planta 4 · Palcos','Level 4 · Boxes'],['planos/ros-5','Planta 5 · Palcos y lounge','Level 5 · Boxes & lounge']],
@@ -98,11 +96,11 @@ venue('rosario', 'Rosario Arena', 'ROSARIO · PARQUE INDEPENDENCIA', 'r-platea',
        ('Estamos transformando el predio de la Nueva Rural en un polo de entretenimiento activo los 365 días.', 'We are turning the Nueva Rural grounds into an entertainment hub active 365 days a year.'),
        ('Frente al Parque Independencia, en el corazón de la ciudad de Rosario.', 'Facing Parque Independencia, in the heart of Rosario.', 1),
        ('Más de <b>70 shows</b> y <b>550.000 espectadores</b> por año.', 'More than <b>70 shows</b> and <b>550,000 fans</b> a year.', 1),
-       ('<b>Aeropuerto Internacional</b> Rosario Islas Malvinas, con frecuencias aéreas regionales.', 'Rosario Islas Malvinas <b>International Airport</b>, with regional flight frequencies.', 1)],
+       ('<b>Aeropuerto Internacional Rosario</b>, con frecuencias aéreas <b>nacionales y regionales</b>.', '<b>Rosario International Airport</b>, with <b>domestic and regional</b> flights.', 1)],
       [('Inauguración', 'Opening', '3Q 2027', 'Q3 2027'), ('Capacidad', 'Capacity', '10.664', '10,664'), ('Palcos VIP', 'VIP boxes', '26', '26'), ('Lounge VIP', 'VIP lounge', '1', '1')],
       ('+ 2,9 M', '+ 2.9 M', 'Rosario Arena pone en valor un espacio histórico, con impacto directo en toda la región: Gran Rosario, Santa Fe, Paraná, el norte de Buenos Aires y el sur de Santa Fe y Entre Ríos.',
        'Rosario Arena revives a historic site with a direct impact on the whole region: Greater Rosario, Santa Fe, Paraná, northern Buenos Aires and southern Santa Fe and Entre Ríos.', 'Rosario'),
-      [('r-ext3', 'Vista exterior', 'Exterior'), ('r-locales', 'Hall de acceso', 'Entrance hall'), ('r-platea', 'La sala', 'The arena'), ('r-campo', 'El campo en noche de show', 'The floor on show night'), ('r-platea2', 'La platea', 'The stands'), ('r-palco', 'Palcos con vista al escenario', 'Boxes facing the stage'), ('r-vip', 'Lounge VIP', 'VIP lounge'), ('r-ext1', 'El predio al atardecer', 'The site at sunset')],
+      [('r-ext3', 'Vista exterior', 'Exterior'), ('r-locales', 'Hall de acceso', 'Entrance hall'), ('r-platea', 'La sala', 'The arena'), ('r-campo', 'El campo en noche de show', 'The floor on show night'), ('r-platea2', 'La platea', 'The stands'), ('r-palco', 'Palcos con vista al escenario', 'Boxes facing the stage'), ('r-ext1', 'El predio al atardecer', 'The site at sunset')],
       [('pl-ros-planta', 'Planta baja', 'Ground floor'), ('ros-plano-s1', 'Corte lateral', 'Side section')],
       [('Versatilidad y eficiencia en las configuraciones', 'Versatility and efficiency in every layout'),
        [('Cuatro configuraciones: de 3.800 a 10.664 personas.', 'Four layouts: from 3,800 to 10,664 people.'),
@@ -113,11 +111,11 @@ tour('r-locales', 'Rosario Arena', 'https://kuula.co/share/LCHDT/collection/7dcC
 
 venue('cordoba', 'Córdoba Arena', 'CÓRDOBA · NUEVA CÓRDOBA', 'c-aerea',
       ('La primera ciudad del interior en actividad económica y cultural se prepara para recibir las grandes giras globales.', 'The leading city of Argentina’s interior in economic and cultural activity gets ready for the major global tours.'),
-      [('Más de 1,5 M de habitantes, base universitaria y mercado corporativo.', '1.5M+ people, a strong university base and corporate market.'),
-       ('En Nueva Córdoba, junto al Distrito de las Artes, el polo cultural de la ciudad.', 'In Nueva Córdoba, next to the Distrito de las Artes, the city’s cultural hub.', 1),
-       ('El <b>primer recinto indoor de escala internacional</b> de la ciudad.', 'The city’s <b>first international-scale indoor venue</b>.'),
-       ('Más de <b>100 shows</b> y <b>900.000 espectadores</b> por año.', 'More than <b>100 shows</b> and <b>900,000 fans</b> a year.', 1),
-       ('<b>Aeropuerto Internacional</b> de Córdoba, con frecuencias aéreas regionales.', 'Córdoba <b>International Airport</b>, with regional flight frequencies.', 1)],
+      [('La ciudad posee más de <b>1,5 millones de habitantes</b>, mayormente jóvenes por la gran cantidad de <b>universidades</b>, y un <b>ecosistema corporativo</b> destacado.', 'The city has more than <b>1.5 million people</b>, mostly young thanks to its many <b>universities</b>, and a strong <b>corporate ecosystem</b>.'),
+       ('El venue se ubica en <b>Nueva Córdoba</b>, junto al <b>Distrito de las Artes</b>, el polo cultural y de mayor desarrollo de la ciudad.', 'The venue sits in <b>Nueva Córdoba</b>, next to the <b>Distrito de las Artes</b>, the city’s cultural and fastest-growing hub.', 1),
+       ('Vamos a realizar el primer <b>recinto indoor</b> de escala internacional de la ciudad.', 'We will build the city’s first international-scale <b>indoor venue</b>.', 1),
+       ('Vamos a recibir más de <b>100 shows</b> y <b>900.000 espectadores</b> al año.', 'We will host more than <b>100 shows</b> and <b>900,000 fans</b> a year.', 1),
+       ('La ciudad posee el <b>Aeropuerto Internacional de Córdoba</b>, con gran frecuencia de vuelos nacionales y regionales.', 'The city has <b>Córdoba International Airport</b>, with frequent domestic and regional flights.', 1)],
       [('Inauguración', 'Opening', '4Q 2028', 'Q4 2028'), ('Capacidad', 'Capacity', '12.055', '12,055'), ('Palcos VIP', 'VIP boxes', '36', '36'), ('Lounges VIP', 'VIP lounges', '2', '2')],
       ('+ 3,3 M', '+ 3.3 M', 'Córdoba Arena transforma Nueva Córdoba, el área con mayor potencial de la ciudad, con impacto directo en casi toda la provincia: Gran Córdoba, Punilla, Calamuchita y el corredor de la Ruta 9.',
        'Córdoba Arena transforms Nueva Córdoba, the city’s area with the greatest potential, with a direct impact on almost the whole province: Greater Córdoba, Punilla, Calamuchita and the Route 9 corridor.', 'Córdoba'),
@@ -132,7 +130,7 @@ tour('c-lounge', 'Córdoba Arena', 'https://kuula.co/share/collection/7dMyP?logo
 
 venue('palermo', 'Music Hall', 'BUENOS AIRES · HIPÓDROMO DE PALERMO', 'm-fnoche',
       ('Un ícono arquitectónico que se transforma en un ícono cultural de la Ciudad de Buenos Aires.', 'An architectural icon becoming a cultural icon of the City of Buenos Aires.'),
-      [('En uno de los pabellones más icónicos del Hipódromo, <b>sobre la primera línea de Av. del Libertador, en el corazón del barrio de Palermo</b>.', 'In one of the racecourse’s most iconic pavilions, <b>right on Avenida del Libertador, in the heart of Palermo</b>.'),
+      [('Se emplaza en el tradicional Hipódromo de Palermo, <b>sobre la primera línea de Av. del Libertador, en el corazón del barrio de Palermo</b>.', 'Set in the traditional Palermo racecourse, <b>right on Avenida del Libertador, in the heart of Palermo</b>.'),
        ('Arquitectura única y sustentable: una propuesta moderna en un edificio histórico de la Ciudad.', 'Unique, sustainable architecture: a modern venue inside a historic city building.', 1),
        ('<b>30 palcos corporativos</b> y <b>3 lounges</b> alrededor de una sala íntima.', '<b>30 corporate boxes</b> and <b>3 lounges</b> around an intimate room.', 1),
        ('Bares, restaurantes y terrazas que funcionan más allá de los shows.', 'Bars, restaurants and terraces that work beyond show nights.', 1),
@@ -153,7 +151,7 @@ slide(ph('op-sala-show', 'Teatro Ópera', 'bg', 'm2') + '<div class="wrap over">
       '<h2 class="vname rv">Teatro<small>Ópera</small></h2>' +
       chips([('Capacidad', 'Capacity', '1.900', '1,900'), ('Historia', 'History', 'Desde 1872', 'Since 1872'), ('Estilo', 'Style', 'Art déco 1936', 'Art deco 1936'), ('Patrimonio', 'Heritage', 'Cultural de la Ciudad', 'City cultural heritage')]) +
       lead('Ponemos un pie en el corazón de la cultura del país.', 'We are stepping into the heart of the country’s culture.') +
-      bullets([('Más de <b>150 años de historia</b> y una de las <b>salas más grandes</b> de la avenida de los teatros.', '<b>150+ years of history</b> and one of the <b>largest halls</b> on the theatre avenue.'),
+      bullets([('<b>Inaugurado en 1872</b>, es una de las <b>salas más grandes</b> de la avenida de los teatros.', '<b>Opened in 1872</b>, it is one of the <b>largest halls</b> on the theatre avenue.'),
                ('<b>Patrimonio histórico y cultural</b> de la Ciudad de Buenos Aires.', '<b>Historic and cultural heritage</b> of the City of Buenos Aires.')]) + '</div>', 'full vhero', 'opera')
 slide('<div class="wrap">' + eyebrow('Avenida Corrientes', 'Avenida Corrientes') + h2('El centro cultural de la ciudad que nunca duerme', 'The cultural heart of the city that never sleeps') +
       '<div class="cmap rv" id="cmap"></div></div>', 'cslide')

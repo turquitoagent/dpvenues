@@ -46,6 +46,10 @@ function draw(){var W=el.clientWidth,v=W<760,H=v?Math.round(W*2.1):560,g='';
      g+='<text x="'+lx2+'" y="'+ly2+'" text-anchor="'+an+'" fill="'+(op?CU:CR)+'" font-size="'+(op?15:13)+'" font-weight="'+(op?800:600)+'" paint-order="stroke" stroke="'+BG+'" stroke-width="4">'+e(nm)+'</text><text x="'+lx2+'" y="'+(ly2+13)+'" text-anchor="'+an+'" fill="'+MU+'" font-size="10.5" paint-order="stroke" stroke="'+BG+'" stroke-width="4">'+e(sub)+'</text>';}
  });
  pts.forEach(function(q){var p=q[0];if(q[1]){g+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="20" fill="rgba(208,138,60,.25)"/><circle cx="'+p[0]+'" cy="'+p[1]+'" r="12" fill="'+CU+'" fill-opacity=".95"/>'}else g+='<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="7" fill="'+CR+'" fill-opacity=".8"/>'});
+ // Obelisco: Corrientes y 9 de Julio
+ var ob=P(U(1030),0),k=v?0.8:1;
+ g+='<text x="'+(ob[0]+(v?12:0)).toFixed(1)+'" y="'+(ob[1]-(v?-4:150)).toFixed(1)+'" text-anchor="'+(v?'start':'middle')+'" fill="'+MU+'" font-size="10" letter-spacing="2" font-family="Geist Mono,monospace" paint-order="stroke" stroke="'+BG+'" stroke-width="4">AV. 9 DE JULIO</text>';
+ g+='<g transform="translate('+ob[0].toFixed(1)+','+ob[1].toFixed(1)+') scale('+k+')"><polygon points="0,-30 4,-24 5,0 -5,0 -4,-24" fill="'+CR+'"/><rect x="-9" y="0" width="18" height="3" fill="'+CR+'"/></g>';
  var lb=P(-R*0.62,0);if(!v)g+='<text x="'+(W-24)+'" y="'+(P(R,0)[1]-10)+'" text-anchor="end" fill="'+CU+'" font-size="13" font-weight="700" letter-spacing="2">AV. CORRIENTES</text>';
  el.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'">'+g+'</svg>';
 }

@@ -6,7 +6,7 @@
 <title>Venues v3 · Arenas urbanas, Music Hall y Teatro Ópera</title>
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@300;400;500;600;700&display=swap">
 <style>
 /* VOICE: presentación de venta, una idea por pantalla.
    IDEA: diapositivas a pantalla completa; los puntos aparecen al avanzar.
@@ -48,7 +48,10 @@ h1,h2{font-family:var(--display);margin:0;text-wrap:balance}
 .lead{font-size:clamp(18px,1.7vw,23px);line-height:1.45;color:#DDDACC;max-width:58ch;margin:24px 0 0}
 .bl{list-style:none;margin:26px 0 0;padding:0;max-width:60ch;display:flex;flex-direction:column;gap:12px}
 .bl li{position:relative;padding-left:28px;font-size:clamp(16px,min(1.5vw,2.6vh),21px);line-height:1.42;color:#D3D0C3}
-.bl b,.lead b{color:var(--cream);font-weight:700}
+.lead,.bl li{font-family:var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.lead{font-size:clamp(12px,min(1.02vw,1.9vh),14px)!important;line-height:1.75;font-weight:500;color:#E4E1D3}
+.bl li{font-size:clamp(12px,min(1.02vw,1.9vh),14px)!important;line-height:1.75;font-weight:400}
+.bl b,.lead b{color:var(--copper-hi);font-weight:600}
 .bl li::before{content:"";position:absolute;left:2px;top:.58em;width:8px;height:8px;border-radius:50%;background:var(--copper-hi)}
 
 /* aparición progresiva */
@@ -78,7 +81,7 @@ h1,h2{font-family:var(--display);margin:0;text-wrap:balance}
 @keyframes fade{0%{opacity:0}5%{opacity:1}33%{opacity:1}38%{opacity:0}100%{opacity:0}}
 .cover h1{font-size:clamp(34px,4.8vw,72px);font-weight:900;font-stretch:115%;line-height:.93;text-transform:uppercase;max-width:22ch}
 .names{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-.names a{text-decoration:none;border:1px solid rgba(235,232,217,.35);border-radius:999px;padding:10px 18px;font:600 14px var(--body);background:rgba(10,14,17,.35);backdrop-filter:blur(6px)}
+.names a{text-decoration:none;border:1px solid rgba(235,232,217,.35);border-radius:999px;padding:11px 18px;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;background:rgba(10,14,17,.35);backdrop-filter:blur(6px)}
 .names a:hover{border-color:var(--copper-hi);color:var(--copper-hi)}
 
 /* snapshot */
@@ -116,7 +119,7 @@ h1,h2{font-family:var(--display);margin:0;text-wrap:balance}
 .chips{gap:10px}
 .chips>span{border-top:2px solid var(--copper);background:rgba(10,14,17,.62);padding:9px 16px 11px;display:flex;flex-direction:column;gap:3px;min-width:110px}
 .chips small{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#C9A57A}
-.chips b{font:800 clamp(18px,min(1.8vw,3.1vh),26px)/1.05 var(--body);color:var(--cream);letter-spacing:-.01em}
+.chips b{font:800 clamp(18px,min(1.8vw,3.1vh),26px)/1.05 var(--display);font-stretch:108%;color:var(--cream);letter-spacing:-.01em}
 
 /* región */
 .reg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,64px);align-items:center}
@@ -154,12 +157,12 @@ table.t{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 table.t th,table.t td{padding:10px;border-bottom:1px solid var(--line);text-align:right}
 table.t th:first-child,table.t td:first-child{text-align:left;padding-left:0}
 table.t thead th{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-table.t td{font:500 15px var(--body)}
+table.t td{font:500 14px var(--mono);letter-spacing:.04em}
 table.t td.off{color:#5f6461;font:500 11px var(--mono);letter-spacing:.12em}
 table.t td .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:10px}
 table.t tfoot td{border-bottom:0;border-top:3px solid var(--copper);font:900 24px var(--display);padding-top:14px}
 table.t tfoot td:first-child{font:500 12px var(--mono);letter-spacing:.14em}
-table.t tr.extra td{color:var(--mute);font:500 14px var(--body)!important;border-top:0}
+table.t tr.extra td{color:var(--mute);font:500 13px var(--mono)!important;border-top:0}
 .cplan{margin:0;background:#0b0d10;border-radius:14px;overflow:hidden;aspect-ratio:1800/860;cursor:zoom-in;max-height:58vh;justify-self:center;width:100%}
 .cplan img{width:100%;height:100%;object-fit:contain}
 /* carrusel */
@@ -188,7 +191,7 @@ table.t tr.extra td{color:var(--mute);font:500 14px var(--body)!important;border
 .lb{position:fixed;inset:0;z-index:60;background:rgba(5,7,9,.95);display:none;align-items:center;justify-content:center;padding:24px}
 .lb.on{display:flex}.lb img{max-height:90vh;max-width:95vw;object-fit:contain;background:#fff}
 .lb button{position:absolute;top:16px;right:16px;background:none;border:1px solid var(--line);color:var(--cream);border-radius:999px;width:44px;height:44px;font-size:20px;cursor:pointer}
-.tour{display:inline-flex;align-items:center;gap:10px;margin-top:30px;text-decoration:none;background:var(--copper-hi);color:var(--night);font:700 16px var(--body);padding:16px 26px;border-radius:999px}
+.tour{display:inline-flex;align-items:center;gap:10px;margin-top:30px;text-decoration:none;background:var(--copper-hi);color:var(--night);font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:16px 26px;border-radius:999px}
 .tour:hover{background:var(--cream)}.hint{margin:14px 0 0;color:var(--mute);font-size:14px}
 .tm{position:fixed;inset:0;z-index:70;background:#07090b;display:none;flex-direction:column}.tm.on{display:flex}
 .tm header{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
