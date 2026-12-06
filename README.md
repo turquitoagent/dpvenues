@@ -1,4 +1,4 @@
-# Dale Play Venues · Presentación v3
+# DP Venues · Presentación v3
 
 Sitio de una sola página con Rosario Arena, Córdoba Arena, Music Hall y Teatro Ópera.
 

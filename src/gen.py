@@ -27,14 +27,14 @@ slide('''<div class="hero-bg">
  <figure class="ph move m2 slide-img s2"><img src="fotos/c-r2.jpg" alt="Córdoba Arena"></figure>
  <figure class="ph move m3 slide-img s3"><img src="fotos/m-fnoche.jpg" alt="Music Hall"></figure></div>
  <div class="wrap hero-in">''' + eyebrow('DP Venues', 'DP Venues') +
- '<h1 class="rv">' + bi('Una nueva generación de venues', 'A new generation of venues') + '</h1>' +
+ '<h1 class="rv">' + bi('Liderando el futuro del entretenimiento en Argentina', 'Leading the future of entertainment in Argentina') + '</h1>' +
  '<div class="names rv"><a href="#rosario">Rosario Arena</a><a href="#cordoba">Córdoba Arena</a><a href="#palermo">Music Hall</a></div></div>', 'cover')
 
 # ---------- 2 Snapshot
-rows = [('Capacidad', 'Capacity', ['10.664', '12.055', '3.142'], ['10,664', '12,055', '3,142']),
+rows = [('Capacidad', 'Capacity', ['10.664', '12.055', '3.300'], ['10,664', '12,055', '3,300']),
         ('Palcos VIP', 'VIP boxes', ['26', '36', '30'], None),
         ('Lounges VIP', 'VIP lounges', ['1', '2', '3'], None),
-        ('Espectadores por año', 'Fans per year', ['600 K', '700 K', '350 K'], ['600K', '700K', '350K']),
+        ('Espectadores por año', 'Fans per year', ['600 K', '1 M', '350 K'], ['600K', '1M', '350K']),
         ('Apertura', 'Opening', ['3Q 2027', '4Q 2028', '4Q 2028'], None)]
 heads = [('r-ext3', 'Rosario', 'Rosario Arena'), ('c-r1', 'Córdoba', 'Córdoba Arena'), ('m-fnoche', 'Buenos Aires', 'Music Hall')]
 t = '<div class="vt rv"><div class="corner"></div>' + ''.join('<div class="hd"><figure class="ph"><img src="fotos/%s.jpg" alt="%s" loading="lazy"></figure><span><small>%s</small>%s</span></div>' % (k, n, c, n) for k, c, n in heads)
@@ -46,19 +46,19 @@ slide('<div class="wrap">' + eyebrow('Snapshot', 'Snapshot') + h2('Tres proyecto
 
 # ---------- 3 La oportunidad
 slide('<div class="split"><div class="txt">' + eyebrow('La oportunidad', 'The opportunity') +
-      h2('La red de venues más importante del país', 'The country’s most important venue network') +
+      h2('Estamos construyendo la red de venues más importante del país', 'We are building the country’s most important venue network') +
       bullets([('El interior del país no tiene recintos indoor de escala internacional.', 'The rest of the country has no international-scale indoor venues.'),
                ('Para ver un gran show, el público tiene que viajar.', 'To see a major show, fans have to travel.'),
-               ('Más de 7,5 millones de personas viven a menos de 200 km de las ciudades de Rosario y Córdoba.', 'More than 7.5 million people live within 200 km of the cities of Rosario and Córdoba.'),
-               ('Vamos a llevar los shows adonde está el público y reactivar las ciudades: más fechas, más turismo, más vida cultural.', 'We will take shows to where the audience is and revive cities: more dates, more tourism, more cultural life.', 1),
+               ('Más de 6 millones de personas viven a menos de 200 km de las ciudades de Rosario y Córdoba.', 'More than 6 million people live within 200 km of the cities of Rosario and Córdoba.'),
+               ('Llevamos los shows adonde está el público y reactivamos ciudades: más fechas, más turismo, más vida cultural.', 'We take shows to where the audience is and revive cities: more dates, more tourism, more cultural life.', 1),
                ('Rosario y Córdoba se suman al circuito de las giras internacionales.', 'Rosario and Córdoba join the international touring circuit.', 1)]) +
       '</div>' + ph('c-bowl', 'Público en Córdoba Arena', 'big', 'm2') + '</div>')
 
 # ---------- 5 Arena urbana
 slide(ph('c-r4', 'Córdoba Arena en la ciudad', 'bg', 'm3') + '<div class="wrap over">' + eyebrow('El concepto', 'The concept') +
       h2('Centros de entretenimiento urbano', 'Urban entertainment centers') +
-      lead('Llevaremos los shows al corazón de las principales ciudades del país.', 'We will bring shows to the heart of the country’s main cities.') +
-      bullets([('Haremos foco en el desarrollo urbano y la logística inteligente: a los recintos se llega en transporte público, a pie o en auto.', 'A focus on urban development and smart logistics: the venues are reachable by public transport, on foot or by car.'),
+      lead('Estamos llevando los shows al corazón de las principales ciudades del país.', 'We are bringing shows to the heart of the country’s main cities.') +
+      bullets([('Hacemos foco en el desarrollo urbano y la logística inteligente: a los recintos se llega en transporte público, a pie o en auto.', 'A focus on urban development and smart logistics: the venues are reachable by public transport, on foot or by car.'),
                ('Rodeada de hoteles, gastronomía, universidades y vida urbana.', 'Surrounded by hotels, restaurants, universities and city life.', 1),
                ('Activa la zona antes, durante y después de cada show.', 'It brings the area to life before, during and after every show.', 1)]) + '</div>', 'full')
 
@@ -92,14 +92,16 @@ def tour(poster, name, url, lbl_es, lbl_en):
       '<p class="hint rv">' + bi('Arrastrá para mirar alrededor.', 'Drag to look around.') + '</p></div>', 'full')
 
 venue('rosario', 'Rosario Arena', 'ROSARIO · PARQUE INDEPENDENCIA', 'r-platea',
-      ('Crearemos el arena más moderno de la región, en una de las grandes plazas culturales del país: Rosario.', 'We will build the region’s most modern arena in one of the country’s great cultural cities: Rosario.'),
-      [('Transformaremos el predio de la Nueva Rural en un polo de entretenimiento activo los 365 días.', 'We will turn the Nueva Rural grounds into an entertainment hub active 365 days a year.'),
+      ('Estamos construyendo el arena más moderno de la región, en una de las grandes plazas culturales del país: Rosario.', 'We are building the region’s most modern arena in one of the country’s great cultural cities: Rosario.'),
+      [('Abre en 10 meses: la obra ya está al 50% de ejecución.', 'Opening in 10 months: construction is already 50% complete.'),
+       ('Estamos transformando el predio de la Nueva Rural en un polo de entretenimiento activo los 365 días.', 'We are turning the Nueva Rural grounds into an entertainment hub active 365 days a year.'),
        ('Frente al Parque Independencia, en el corazón de la ciudad de Rosario.', 'Facing Parque Independencia, in the heart of Rosario.', 1),
-       ('Más de 70 shows y 600.000 espectadores por año.', 'More than 70 shows and 600,000 fans a year.', 1)],
+       ('Más de 70 shows y 600.000 espectadores por año.', 'More than 70 shows and 600,000 fans a year.', 1),
+       ('Aeropuerto Internacional Rosario Islas Malvinas, con vuelos nacionales e internacionales.', 'Rosario Islas Malvinas International Airport, with domestic and international flights.', 1)],
       [('Apertura 3Q 2027', 'Opening Q3 2027'), ('10.664 personas', '10,664 capacity'), ('26 palcos VIP', '26 VIP boxes'), ('1 lounge VIP', '1 VIP lounge')],
-      ('+ 4,3 M', '+ 4.3 M', 'Rosario Arena pone en valor un espacio histórico, con impacto directo en toda la región: Gran Rosario, Santa Fe, Paraná, el norte de Buenos Aires y el sur de Santa Fe y Entre Ríos.',
+      ('+ 2,9 M', '+ 2.9 M', 'Rosario Arena pone en valor un espacio histórico, con impacto directo en toda la región: Gran Rosario, Santa Fe, Paraná, el norte de Buenos Aires y el sur de Santa Fe y Entre Ríos.',
        'Rosario Arena revives a historic site with a direct impact on the whole region: Greater Rosario, Santa Fe, Paraná, northern Buenos Aires and southern Santa Fe and Entre Ríos.', 'Rosario'),
-      [('r-ext3', 'Vista exterior', 'Exterior'), ('r-locales', 'Hall de acceso', 'Entrance hall'), ('r-platea', 'La sala', 'The arena'), ('r-s3', 'Noche de show', 'Show night'), ('r-s4', 'Palcos con vista al escenario', 'Boxes facing the stage'), ('r-s1', 'Lounge VIP', 'VIP lounge'), ('r-ext1', 'El predio al atardecer', 'The site at sunset')],
+      [('r-ext3', 'Vista exterior', 'Exterior'), ('r-locales', 'Hall de acceso', 'Entrance hall'), ('r-platea', 'La sala', 'The arena'), ('r-campo', 'El campo en noche de show', 'The floor on show night'), ('r-platea2', 'La platea', 'The stands'), ('r-palco', 'Palcos con vista al escenario', 'Boxes facing the stage'), ('r-vip', 'Lounge VIP', 'VIP lounge'), ('r-ext1', 'El predio al atardecer', 'The site at sunset')],
       [('pl-ros-planta', 'Planta baja', 'Ground floor'), ('ros-plano-s1', 'Corte lateral', 'Side section')],
       [('Versatilidad y eficiencia en las configuraciones', 'Versatility and efficiency in every layout'),
        [('Cuatro configuraciones: de 3.800 a 10.664 personas.', 'Four layouts: from 3,800 to 10,664 people.'),
@@ -108,17 +110,17 @@ venue('rosario', 'Rosario Arena', 'ROSARIO · PARQUE INDEPENDENCIA', 'r-platea',
 
 tour('r-locales', 'Rosario Arena', 'https://kuula.co/share/LCHDT/collection/7dcCN?logo=-1&info=0&fs=1&vr=1&initload=0&thumbs=1', 'Recorrido 360°', '360° tour')
 
-venue('cordoba', 'Córdoba Arena', 'CÓRDOBA · NUEVA CÓRDOBA', 'c-r2',
-      ('La segunda ciudad más importante del país se prepara para recibir las grandes giras globales.', 'The country’s second most important city gets ready for the major global tours.'),
-      [('Segunda ciudad de Argentina por economía y población: más de 1,5 M de habitantes, base universitaria y mercado corporativo.', 'Argentina’s second city by economy and population: 1.5M+ people, a strong university base and corporate market.'),
+venue('cordoba', 'Córdoba Arena', 'CÓRDOBA · NUEVA CÓRDOBA', 'c-aerea',
+      ('La primera ciudad del interior en actividad económica y cultural se prepara para recibir las grandes giras globales.', 'The leading city of Argentina’s interior in economic and cultural activity gets ready for the major global tours.'),
+      [('Más de 1,5 M de habitantes, base universitaria y mercado corporativo.', '1.5M+ people, a strong university base and corporate market.'),
        ('En Nueva Córdoba, junto al Distrito de las Artes, el polo cultural de la ciudad.', 'In Nueva Córdoba, next to the Distrito de las Artes, the city’s cultural hub.', 1),
        ('El primer recinto indoor de escala internacional de la ciudad.', 'The city’s first international-scale indoor venue.'),
-       ('Más de 80 shows y 700.000 espectadores por año.', 'More than 80 shows and 700,000 fans a year.', 1),
-       ('La ciudad con mayor conectividad aérea del país.', 'The country’s best-connected city by air.', 1)],
+       ('Más de 100 shows y 1 M de espectadores por año.', 'More than 100 shows and 1M fans a year.', 1),
+       ('Aeropuerto Internacional de Córdoba, el de mayor conectividad aérea del interior del país.', 'Córdoba International Airport, the best-connected airport in Argentina’s interior.', 1)],
       [('Apertura 4Q 2028', 'Opening Q4 2028'), ('12.055 personas', '12,055 capacity'), ('36 palcos VIP', '36 VIP boxes'), ('2 lounges VIP', '2 VIP lounges')],
       ('+ 3,3 M', '+ 3.3 M', 'Córdoba Arena transforma Nueva Córdoba, el área con mayor potencial de la ciudad, con impacto directo en casi toda la provincia: Gran Córdoba, Punilla, Calamuchita y el corredor de la Ruta 9.',
        'Córdoba Arena transforms Nueva Córdoba, the city’s area with the greatest potential, with a direct impact on almost the whole province: Greater Córdoba, Punilla, Calamuchita and the Route 9 corridor.', 'Córdoba'),
-      [('c-r2', 'Vista exterior', 'Exterior'), ('c-r1', 'Acceso principal', 'Main entrance'), ('c-bowl', 'Noche de show', 'Show night'), ('c-r3', 'En el corazón de la ciudad', 'In the heart of the city'), ('c-palco', 'Palco corporativo', 'Corporate box'), ('c-lounge', 'Lounge VIP', 'VIP lounge'), ('c-r4', 'Nueva Córdoba', 'Nueva Córdoba')],
+      [('c-aerea', 'Vista aérea', 'Aerial view'), ('c-r2', 'Vista exterior', 'Exterior'), ('c-r1', 'Acceso principal', 'Main entrance'), ('c-bowl', 'Noche de show', 'Show night'), ('c-r3', 'En el corazón de la ciudad', 'In the heart of the city'), ('c-palco', 'Palco corporativo', 'Corporate box'), ('c-lounge', 'Lounge VIP', 'VIP lounge'), ('c-r4', 'Nueva Córdoba', 'Nueva Córdoba')],
       [('pl-cba-platea', 'Planta de platea', 'Seating level'), ('pl-cba-corte', 'Corte en perspectiva', 'Perspective section')],
       [('Versatilidad y eficiencia en las configuraciones', 'Versatility and efficiency in every layout'),
        [('Cuatro configuraciones: de 4.900 a 12.055 personas.', 'Four layouts: from 4,900 to 12,055 people.'),
@@ -133,9 +135,9 @@ venue('palermo', 'Music Hall', 'BUENOS AIRES · HIPÓDROMO DE PALERMO', 'm-fnoch
        ('30 palcos corporativos y 3 lounges alrededor de una sala íntima.', '30 corporate boxes and 3 lounges around an intimate room.', 1),
        ('Bares, restaurantes y terrazas que funcionan más allá de los shows.', 'Bars, restaurants and terraces that work beyond show nights.', 1),
        ('350.000 tickets por año.', '350,000 tickets a year.', 1)],
-      [('Apertura 4Q 2028', 'Opening Q4 2028'), ('3.142 personas', '3,142 capacity'), ('30 palcos VIP', '30 VIP boxes'), ('3 lounges VIP', '3 VIP lounges')],
+      [('Apertura 4Q 2028', 'Opening Q4 2028'), ('3.300 personas', '3,300 capacity'), ('30 palcos VIP', '30 VIP boxes'), ('3 lounges VIP', '3 VIP lounges')],
       None,
-      [('m-fnoche', 'Fachada de noche', 'Facade at night'), ('m-sala1', 'La sala', 'The hall'), ('m-palco', 'Vista desde un palco', 'View from a box'), ('m-sala8', 'Acceso a la platea', 'Entrance to the stalls'), ('m-esc', 'La sala desde el escenario', 'The hall from the stage'), ('m-pvista', 'Palco con vista al escenario', 'Box facing the stage'), ('m-pbarra', 'Palco con barra', 'Box with bar'), ('m-barra', 'Barra de palco', 'Box bar'), ('m-fdia', 'Fachada sobre Libertador', 'Facade on Libertador')],
+      [('m-fnoche', 'Fachada de noche', 'Facade at night'), ('m-sala1', 'La sala', 'The hall'), ('m-palco', 'Vista desde un palco', 'View from a box'), ('m-sala8', 'Acceso a la platea', 'Entrance to the stalls'), ('m-esc', 'La sala desde el escenario', 'The hall from the stage'), ('m-palco2', 'Palco con vista al escenario', 'Box facing the stage'), ('m-pasillo', 'Pasillo de palcos', 'Box corridor'), ('m-pbarra', 'Palco con barra', 'Box with bar'), ('m-fdia', 'Fachada sobre Libertador', 'Facade on Libertador')],
       [('pl-mh-planta', 'Planta baja', 'Ground floor'), ('pl-mh-corte', 'Corte', 'Section')],
       [('Una sala que se adapta a cada formato', 'A room that adapts to every format'),
        [('Show de pie o sentado, con el mismo nivel de experiencia.', 'Standing or seated shows, with the same level of experience.'),
@@ -157,7 +159,7 @@ opg=[('op-fachada','Fachada art déco'),('op-foyer','Foyer'),('op-sala-lateral',
 slide('<div class="car rv"><button type="button" class="cbtn prev" aria-label="Anterior">‹</button><button type="button" class="cbtn next" aria-label="Siguiente">›</button><div class="track">' + ''.join('<figure class="cf" data-zoom><img src="fotos/%s.jpg" alt="%s" loading="lazy"></figure>' % (k, E(a)) for k, a in opg) + '</div></div>', 'galslide carslide opcar')
 
 # ---------- Cierre
-slide(ph('r-s3', 'Show', 'bg', 'm3') + '<div class="wrap over end"><h2 class="thanks rv">' + bi('Gracias', 'Thank you') + '</h2></div>', 'full close')
+slide(ph('r-campo', 'Show', 'bg', 'm3') + '<div class="wrap over end"><h2 class="thanks rv">' + bi('Gracias', 'Thank you') + '</h2></div>', 'full close')
 
 body = '\n'.join(S)
 import os
