@@ -144,7 +144,7 @@ venue('palermo', 'Music Hall', 'BUENOS AIRES · HIPÓDROMO DE PALERMO', 'm-fdia'
        ('<b>350.000 tickets</b> por año.', '<b>350,000 tickets</b> a year.', 1)],
       [('Inauguración', 'Opening', '4Q 2028', 'Q4 2028'), ('Capacidad', 'Capacity', '3.300', '3,300'), ('Palcos VIP', 'VIP boxes', '30', '30'), ('Lounges VIP', 'VIP lounges', '3', '3')],
       None,
-      [('m-fnoche', 'Fachada de noche', 'Facade at night'), ('m-fdia', 'Fachada sobre Libertador', 'Facade on Libertador'), ('m-hall2', 'Áreas comerciales', 'Retail areas'), ('m-bar', 'Lounge', 'Lounge'), ('m-sala1', 'La sala', 'The hall'), ('m-palco', 'Vista desde un palco', 'View from a box'), ('m-sala8', 'Acceso al campo', 'Entrance to the floor'), ('m-esc', 'La sala desde el escenario', 'The hall from the stage'), ('m-pasillo', 'Pasillo de palcos', 'Box corridor')],
+      [('m-fnoche', 'Fachada de noche', 'Facade at night'), ('m-fdia', 'Fachada sobre Libertador', 'Facade on Libertador'), ('m-hall2', 'Áreas comerciales', 'Retail areas'), ('m-bar', 'Lounge', 'Lounge'), ('m-sala1', 'La sala', 'The hall'), ('m-palco', 'Vista desde un palco', 'View from a box'), ('m-sala8', 'Acceso a la sala', 'Entrance to the hall'), ('m-esc', 'La sala desde el escenario', 'The hall from the stage'), ('m-pasillo', 'Pasillo de palcos', 'Box corridor')],
       [('pl-mh-planta', 'Planta baja', 'Ground floor'), ('pl-mh-corte', 'Corte', 'Section')],
       [('Una sala que se adapta a cada formato', 'A room that adapts to every format'),
        [('Show de pie o sentado, con el mismo nivel de experiencia.', 'Standing or seated shows, with the same level of experience.'),
